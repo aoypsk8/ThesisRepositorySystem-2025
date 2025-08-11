@@ -1,0 +1,27 @@
+
+
+get http://localhost:4001/api/thesis/getAllThesisTheMostView
+
+
+
+
+###
+
+get http://127.0.0.1:3000/api/users/getLogsByDay
+
+###
+
+get http://localhost:4001/api/users/getLoginCountByLast12Months
+
+
+
+
+### Add a comment to a thesis
+POST http://localhost:4001/api/thesis/comment/add
+Content-Type: application/json
+
+{
+  "user_id": 61,
+  "thesis_id": 27,
+  "comment": "This thesis is very helpful and well-written!"
+}

@@ -1,0 +1,26 @@
+### 🔍 Get all faculties
+GET http://localhost:4001/api/faculty/getAll
+Content-Type: application/json
+
+
+### ➕ Create a new faculty
+POST http://localhost:4001/api/faculty/create
+Content-Type: application/json
+
+{
+  "FacultyName": "ທົດສອບ 123"
+}
+
+
+### ✏️ Update an existing faculty
+PUT http://localhost:4001/api/faculty/update/27
+Content-Type: application/json
+
+{
+  "FacultyName": "ທົດສອບ 123 - ອັບເດດ"
+}
+
+
+### ❌ Delete a faculty
+DELETE http://localhost:4001/api/faculty/delete/27
+Content-Type: application/json

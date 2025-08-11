@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* Make sure your global styles include the font-family */
+body {
+  font-family: "Noto Sans Lao", sans-serif;
+}
+
+.custom-toast {
+  font-family: "Noto Sans Lao", sans-serif;
+}
+.custom-toast-body {
+  font-family: "Noto Sans Lao", sans-serif;
+}
+.custom-dropdown .p-dropdown-label {
+  font-family: 'YourCustomFont', sans-serif;
+  font-size: 14px; /* Adjust the size as needed */
+}

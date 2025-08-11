@@ -1,0 +1,12 @@
+### Add thesis to favorites
+POST http://localhost:4001/api/thesis/favorite/add
+Content-Type: application/json
+
+{
+  "userId": 61,
+  "thesisId": 27
+}
+
+
+### Get favorite theses by user
+GET http://localhost:4001/api/thesis/favorite/user/61

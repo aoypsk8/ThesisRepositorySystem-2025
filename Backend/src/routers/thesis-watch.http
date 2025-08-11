@@ -1,0 +1,14 @@
+### ✅ Add Watch History
+POST http://localhost:4001/api/thesis/watch-history/add
+Content-Type: application/json
+
+{
+  "userId": 61,
+  "thesisId": 27
+}
+
+### 📚 Get Watch History by User
+GET http://localhost:4001/api/thesis/watch-history/user/61
+Accept: application/json
+
+
